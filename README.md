@@ -29,7 +29,8 @@ The design process followed these key steps:
 - Simple and intuitive navigation
 
 ## 📷 Screenshots
-   <img width="402" height="874" alt="Home" src="https://github.com/user-attachments/assets/3d2f771c-309b-4d0e-9e3f-44311cb9346e" />
+ <img width="1448" height="1088" alt="iPhone 15 Pro" src="https://github.com/user-attachments/assets/56cf793f-d25a-4f7a-ab80-fa8fa5c23ea2" />
+
 
 ## 🔗 Case Study Link
 You can view the full case study here:  
